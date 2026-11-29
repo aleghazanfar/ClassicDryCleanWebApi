@@ -1,0 +1,43 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build Results
+[Bb]in/
+[Oo]bj/
+
+# NuGet
+*.nupkg
+*.snupkg
+
+# Logs
+*.log
+
+# Application Settings - Sensitive Information
+appsettings.Development.json
+
+# Environment Variables
+.env
+.env.*
+
+# Publish
+publish/
+PublishProfiles/
+
+# SQL Server Database Files
+*.mdf
+*.ldf
+
+# Temporary Files
+*.tmp
+*.bak
+
+# Node Modules (React)
+node_modules/
+
+# React Build
+dist/
+build/

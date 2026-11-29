@@ -1,0 +1,6 @@
+@ClassicDryCleanApiProject_HostAddress = http://localhost:5234
+
+GET {{ClassicDryCleanApiProject_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
