@@ -7,9 +7,9 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassicDryCleanApiProject",
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "1.DatabaseModels", "1.DatabaseModels", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "3.Infrastructure", "3.Infrastructure", "{2AF0E007-AC27-429C-B341-55E818BDA7F5}"
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2.Infrastructure", "2.Infrastructure", "{2AF0E007-AC27-429C-B341-55E818BDA7F5}"
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "4.ApiProject", "4.ApiProject", "{36BE74E7-E8CA-4DEC-86DE-604B9C0CD087}"
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "3.ApiProject", "3.ApiProject", "{36BE74E7-E8CA-4DEC-86DE-604B9C0CD087}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataBaseModels", "..\ClassicDryCleanDBModels\DataBaseModels.csproj", "{7DADD105-6457-4A89-A404-63EB28D8D5DC}"
 EndProject

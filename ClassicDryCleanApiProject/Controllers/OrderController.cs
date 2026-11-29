@@ -30,6 +30,7 @@ namespace ClassicDryCleanApiProject.Controllers
         [HttpGet("listOrders")]
         public async Task<IActionResult> GetListOrders()
         {
+            //check results
             var result = await _orderService.GetListOrder();
             if (result is null)
             {
